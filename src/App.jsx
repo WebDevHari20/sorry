@@ -79,7 +79,7 @@ const PremiumSorryPage = () => {
         <div className="text-center space-y-6">
           <div className="text-9xl">✨💖✨</div>
           <h2 className="text-4xl font-black text-[#FF4D6D]">I KNEW IT! 🥰</h2>
-          <p className="text-xl text-[#FF758F] font-bold">Party tonight? My treat! 🍕🍫</p>
+          <p className="text-xl text-[#FF758F] font-bold">hihihi mujhe pata tha ab kal hum clg aayenge maje karenge aur padhenge bhi..😘😘😘 block se hata do..👉👈</p>
           <div className="flex gap-4 justify-center pt-4">
             <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">🎁</div>
             <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg">🎸</div>
